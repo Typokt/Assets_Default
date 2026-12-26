@@ -44,6 +44,12 @@ An additional 53 **Clean** variants are available inside their original entries.
 - **Favorites** collects bookmarked items. Select **Download selection** to export a ZIP with an index and included notices.
 - **Full screen** uses the available display resolution. Press **Esc** to return. Zoom and pan are available for inspecting details.
 
+### Illustrated portraits
+
+![Six original vector portraits](docs/images/portraits.svg)
+
+Open **Illustrations** and search for `Rostos ilustrados`. Use the arrows or swipe to browse six original portraits. Enter a name to generate a repeatable face, then select **Save SVG**. Leave the field empty to save the portrait on display. The generator works locally and keeps the name out of the SVG.
+
 ## Export formats
 
 | Format | What you get |
@@ -83,4 +89,4 @@ To check the catalog locally with Python 3.10 or newer, run `python tools/catalo
 
 ## Credits
 
-This distribution includes third-party code, fonts, icons and artwork. Keep the applicable [third-party notices](docs/THIRD_PARTY_NOTICES.txt) when reusing files. Adapted avatar artwork includes *Adventurer Neutral* by Lisa Wischofsky, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+This distribution includes third-party code, fonts, icons and artwork. Keep the applicable [third-party notices](docs/THIRD_PARTY_NOTICES.txt) when reusing files.

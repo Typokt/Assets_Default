@@ -34,6 +34,12 @@ Além dos 1.600 itens, 53 oferecem uma variante **Clean**. Use **←** e **→**
 
 ![Prévia do Disco de órbitas em tema escuro com controles de aparência e exportação](images/preview.png)
 
+### Rostos ilustrados
+
+![Seis retratos vetoriais originais](images/portraits.svg)
+
+Em **Ilustrações**, procure `Rostos ilustrados`. Use as setas ou deslize para ver os seis retratos originais. Digite um nome para gerar um rosto e clique em **Salvar SVG**. Deixe o campo vazio para salvar o retrato em exibição. O mesmo nome gera o mesmo desenho. O processamento é local e o arquivo vetorial não inclui o nome.
+
 ## Exportação
 
 - **Copiar HTML** e **Baixar HTML** preservam as interações e a aparência escolhida.
@@ -58,4 +64,4 @@ Para integrar uma peça com um assistente de programação, anexe o **HTML expor
 
 O catálogo usa dados de exemplo. Revise os formulários, as permissões e a acessibilidade ao integrar uma peça em produção. Para validar a estrutura, execute `python tools/catalog.py` com Python 3.10 ou posterior.
 
-Consulte o [guia de contribuição](../CONTRIBUTING.md) e os [avisos de terceiros](THIRD_PARTY_NOTICES.txt). Os avatares adaptados incluem *Adventurer Neutral*, de Lisa Wischofsky, sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Consulte o [guia de contribuição](../CONTRIBUTING.md) e os [avisos de terceiros](THIRD_PARTY_NOTICES.txt).

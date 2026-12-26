@@ -118,13 +118,6 @@ The name hashing in traits.ts, the whole of blobs/, and the superellipse in
 bots/paths.ts are adapted from blobatar (https://github.com/Alain00/blobatar),
 used under the MIT License.
 
-The art in faces/adventurer-neutral.json is a remix of "Adventurer Neutral"
-(https://www.figma.com/community/file/1184595184137881796) by Lisa Wischofsky,
-licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), as
-distributed by DiceBear. Changes: pupils separated and animated, reactions and
-tap effects added. CC BY 4.0 requires this credit to be visible to anyone a
-published version of Faces reaches.
-
 MIT License
 
 Copyright (c) 2026 Alain
@@ -147,8 +140,6 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-Faces • “Adventurer Neutral”, de Lisa Wischofsky, com alterações. CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
 
 ISC License
 
