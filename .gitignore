@@ -1,0 +1,6 @@
+catalog.local.json
+index.html.tmp
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
